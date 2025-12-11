@@ -1,0 +1,7 @@
+# ConfigManager dependencies
+# Core dependencies (none required for basic functionality)
+
+# Optional dependencies
+pyyaml>=6.0
+toml>=0.10.0
+
